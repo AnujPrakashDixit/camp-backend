@@ -4,10 +4,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "npx nodemon index.js"
   },
   "keywords": [],
-  "author": "",
+  "author": "Anuj Prakash Dixit",
   "license": "ISC",
   "devEngines": {
     "packageManager": {
@@ -22,5 +22,8 @@
     "express": "^5.2.1",
     "jsonwebtoken": "^9.0.3",
     "mongoose": "^9.9.0"
+  },
+  "devDependencies": {
+    "prettier": "3.9.6"
   }
 }
